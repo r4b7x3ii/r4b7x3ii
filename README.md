@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/r4b7x3ii/r4b7x3ii/main/profile.svg?v=8dde2f1a93b2"
+<img src="https://raw.githubusercontent.com/r4b7x3ii/r4b7x3ii/main/profile.svg?v=fe7f83b0ea01"
      alt="r4b7x3ii — Known as Werus"
      width="100%" />
 
